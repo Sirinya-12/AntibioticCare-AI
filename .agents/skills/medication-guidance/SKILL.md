@@ -1,9 +1,4 @@
----
-name: medication-guidance
-description: Provides general guidance about antibiotic use, medication instructions, precautions, and possible adverse effects.
----
-
-# Skill Name: Medication Guidance Skill
+# Medication Guidance Skill
 
 ## Description
 
