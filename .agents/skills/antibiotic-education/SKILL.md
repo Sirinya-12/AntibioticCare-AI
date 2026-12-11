@@ -1,9 +1,4 @@
----
-name: antibiotic-education
-description: Provides basic education about antibiotics, bacterial and viral infections, and the rational use of antibiotics.
----
-
-# Skill Name: Antibiotic Education Skill
+# Antibiotic Education Skill
 
 ## Description
 
